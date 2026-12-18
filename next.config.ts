@@ -5,6 +5,12 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 60 * 60 * 24 * 30,
   },
+  async rewrites() {
+    return [
+      { source: "/vacina", destination: "/landing/vacina.html" },
+      { source: "/campanha", destination: "/landing/campanha.html" },
+    ];
+  },
   async headers() {
     return [
       {
