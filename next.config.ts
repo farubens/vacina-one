@@ -7,6 +7,7 @@ const nextConfig = {
   },
   async rewrites() {
     return [
+      { source: "/campanha-vacina-gripe-2027", destination: "/landing/gripe-2027.html" },
       { source: "/vacina", destination: "/landing/vacina.html" },
       { source: "/campanha", destination: "/landing/campanha.html" },
     ];

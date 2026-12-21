@@ -1,0 +1,108 @@
+.hero-copy h1 .title-accent {
+  display: block;
+  font-size: 1.32em;
+  line-height: 1.08;
+}
+.title-accent b {
+  color: var(--accent-gold);
+  font-style: italic;
+}
+.franchise-cta {
+  color: #276572;
+}
+#cadastro {
+  scroll-margin-top: -100px;
+}
+.lead-form label {
+  display: grid;
+  gap: 6px;
+  color: #102c45;
+  font-weight: 800;
+  font-size: 15px;
+}
+.lead-form input {
+  font-size: 16px;
+  min-width: 0;
+  width: 100%;
+}
+.lead-form .permission {
+  grid-template-columns: 22px auto;
+  align-items: start;
+  font-size: 14px;
+  line-height: 1.45;
+  background: #e8f9f9;
+  padding: 12px;
+}
+.permission a {
+  text-decoration: underline;
+}
+.permission input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0;
+}
+.lead-form button[type="submit"]:not(.vaccine-select-trigger) {
+  font: bold 16px Manrope;
+}
+[role="status"] {
+  background: white;
+  color: var(--deep-blue);
+  padding: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.form-copy p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--brand-blue);
+  margin-top: 16px;
+}
+#empresas {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 5%;
+}
+#empresas img {
+  width: 100%;
+  height: auto;
+}
+#empresas ul {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0;
+}
+#empresas li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+#empresas li:before {
+  content: "✓";
+  color: #007373;
+  font-weight: 900;
+}
+.eyebrow {
+  font-weight: 800;
+  color: #006b70;
+}
+@media (max-width: 900px) {
+  #empresas {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  #cadastro {
+    scroll-margin-top: 0;
+  }
+}
+@media (max-width: 768px) {
+  .hero-copy h1 .title-accent {
+    font-size: clamp(38px, 11vw, 56px);
+  }
+  .actions .btn {
+    padding-inline: 12px;
+  }
+  .fixed .btn {
+    background: var(--deep-blue);
+  }
+}

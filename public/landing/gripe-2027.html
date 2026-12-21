@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vacina da Gripe 2027 em Campinas | VacinaOne</title>
+    <meta
+      name="description"
+      content="Cadastre sua família para receber novidades da campanha de gripe 2027 em Campinas ou solicite uma proposta de vacinação na sua empresa."
+    />
+    <link
+      rel="canonical"
+      href="https://lp.vacinaone.com.br/campanha-vacina-gripe-2027"
+    />
+    <meta
+      property="og:url"
+      content="https://lp.vacinaone.com.br/campanha-vacina-gripe-2027"
+    />
+    <meta
+      property="og:title"
+      content="Vacina da Gripe 2027 em Campinas | VacinaOne"
+    />
+    <meta
+      property="og:description"
+      content="Cadastre sua família para receber novidades da campanha de gripe 2027 em Campinas ou solicite uma proposta de vacinação na sua empresa."
+    />
+    <meta
+      property="og:image"
+      content="https://lp.vacinaone.com.br/landing/familia-2027.webp"
+    />
+    <link rel="stylesheet" href="/landing-theme.css" />
+    <link rel="stylesheet" href="/landing/style.css" />
+    <link rel="stylesheet" href="/landing/gripe-2027.css" />
+    <script defer src="/landing/contact.js"></script>
+    <script defer src="/landing/gripe-2027.js"></script>
+  </head>
+  <body>
+    <main class="landing-page">
+      <header class="site-header">
+        <div class="container nav-shell">
+          <a href="#inicio" class="brand"
+            ><img
+              class="brand-logo"
+              src="/landing/logo.svg"
+              width="212"
+              height="53"
+              alt="VacinaOne"
+          /></a>
+          <a class="franchise-cta interactive-btn" href="#cadastro"
+            >CADASTRE-SE</a
+          >
+        </div>
+      </header>
+      <div id="inicio"></div>
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="reveal hero-media">
+            <div class="hero-media-stack">
+              <div class="hero-photo hero-photo-top">
+                <img
+                  class="hero-photo-image"
+                  src="/landing/menino.webp"
+                  alt="Criança sorrindo"
+                  width="600"
+                  height="600"
+                />
+              </div>
+              <div class="hero-photo hero-photo-bottom">
+                <img
+                  class="hero-photo-image"
+                  src="/landing/bebe.webp"
+                  alt="Bebê sorrindo"
+                  width="500"
+                  height="500"
+                />
+              </div>
+            </div>
+            <div class="hero-photo hero-photo-main">
+              <img
+                class="hero-photo-image"
+                src="/landing/familia-2027.webp"
+                alt="Família de diferentes gerações sorrindo"
+                width="760"
+                height="888"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="hero-badge">Proteção em primeiro lugar</div>
+          </div>
+
+          <div class="reveal hero-copy">
+            <h1>
+              Vacina da <span class="title-accent">Gripe <b>2027</b></span>
+            </h1>
+            <p class="hero-description">
+              Antecipe o planejamento da
+              <span class="hero-highlight">vacinação da sua família.</span>
+            </p>
+            <div class="actions">
+              <a class="btn interactive-btn" href="#cadastro"
+                >Cadastre-se para receber novidades</a
+              >
+              <a href="#empresas">Vacinação na empresa ↓</a>
+            </div>
+            <p class="note">Taquaral, Campinas · SP</p>
+          </div>
+        </div>
+      </section>
+      <section class="highlight-section">
+        <div class="container highlight-grid">
+          <div class="reveal highlight-copy">
+            <h2>
+              Que tal incluir a <span>vacinação da sua família</span> nos
+              cuidados de <strong>2027?</strong>
+            </h2>
+            <p>
+              A prevenção contra a gripe também faz parte do planejamento de um
+              novo ano.
+            </p>
+            <a class="jump interactive-btn" href="#cadastro"
+              >Quero me cadastrar</a
+            >
+          </div>
+          <div class="reveal robot-wrap">
+            <img
+              class="robot-image"
+              src="/landing/robo.webp"
+              width="900"
+              height="1364"
+              alt="Mascote VacinaOne"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section" id="cadastro">
+        <div class="container form-grid">
+          <div class="reveal">
+            <form
+              class="lead-form"
+              action="/api/lead?campaign=gripe-2027"
+              method="post"
+            >
+              <label
+                >Nome completo<input
+                  name="name"
+                  autocomplete="name"
+                  required
+                  minlength="3"
+                  maxlength="120"
+              /></label>
+              <label
+                >WhatsApp com DDD<input
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  placeholder="(19) 99999-9999"
+                  required
+                  maxlength="40"
+              /></label>
+              <label
+                >E-mail<input
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  maxlength="180"
+                  required
+              /></label>
+              <input
+                class="lead-honeypot"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <label class="permission"
+                ><input
+                  type="checkbox"
+                  required
+                  name="consent"
+                  value="yes"
+                /><span
+                  >Quero receber novidades desta campanha por WhatsApp e e-mail.
+                  Li a
+                  <a
+                    href="/politica-de-privacidade"
+                    target="_blank"
+                    rel="noopener"
+                    >política de privacidade</a
+                  >.</span
+                ></label
+              >
+              <button type="submit">Cadastrar meu interesse</button>
+              <div role="status" aria-live="polite" tabindex="-1" hidden></div>
+            </form>
+          </div>
+          <div class="form-copy reveal">
+            <h2 class="form-copy-text">
+              <span class="form-highlight">Cadastro de interesse</span>
+              <strong>Gripe 2027</strong>
+            </h2>
+            <p>
+              Cadastre-se para acompanhar as novidades da campanha da VacinaOne.
+              O agendamento e a reserva de doses serão feitos separadamente.
+            </p>
+          </div>
+        </div>
+      </section>
+      <div class="container extras">
+        <section id="empresas">
+          <div>
+            <p class="eyebrow">Campanha de Gripe 2027 · Vacinação In Company</p>
+            <h2>Leve a vacinação contra a gripe para dentro da sua empresa.</h2>
+            <p>
+              Inclua a vacinação no planejamento de saúde da sua empresa para
+              2027. A VacinaOne organiza a campanha com o RH, de acordo com as
+              necessidades da equipe.
+            </p>
+            <ul>
+              <li>Vacinação no local da empresa</li>
+              <li>Atendimento especializado</li>
+              <li>Planejamento personalizado</li>
+              <li>
+                Mais praticidade e menos deslocamentos para os colaboradores
+              </li>
+            </ul>
+            <a
+              class="btn interactive-btn"
+              data-wa="wa_empresa"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://wa.me/5519971010707?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20uma%20proposta%20de%20vacina%C3%A7%C3%A3o%20contra%20a%20gripe%20em%202027%20para%20minha%20empresa."
+              >Solicite uma proposta</a
+            >
+          </div>
+          <img
+            loading="lazy"
+            width="600"
+            height="400"
+            src="/landing/equipe.webp"
+            alt="Dois profissionais após a vacinação"
+          />
+        </section>
+      </div>
+      <footer id="rodape" class="footer-section">
+        <div class="container footer-grid">
+          <div class="reveal footer-left" style="--reveal-delay: 0s">
+            <img
+              alt="VacinaOne"
+              loading="lazy"
+              width="300"
+              height="86"
+              decoding="async"
+              class="footer-logo"
+              src="/assets/images/brand/logo-vacina-one-white.svg"
+            />
+            <ul class="footer-contact-list">
+              <li>
+                <img
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  width="18"
+                  height="18"
+                  decoding="async"
+                  class="footer-contact-icon"
+                  src="/assets/images/landing/sections/email.svg"
+                /><span>atendimento@vacinaone.com.br</span>
+              </li>
+              <li>
+                <img
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  width="18"
+                  height="18"
+                  decoding="async"
+                  class="footer-contact-icon"
+                  src="/assets/images/social/whatsapp.svg"
+                /><a
+                  href="https://wa.me/5519971010707?text=Ol%C3%A1%21%20Quero%20informa%C3%A7%C3%B5es%20sobre%20a%20campanha%20de%20vacina%C3%A7%C3%A3o%20contra%20a%20gripe%20de%202027%20para%20minha%20fam%C3%ADlia."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >19 97101-0707</a
+                >
+              </li>
+              <li>
+                <img
+                  alt=""
+                  aria-hidden="true"
+                  loading="lazy"
+                  width="18"
+                  height="18"
+                  decoding="async"
+                  class="footer-contact-icon"
+                  src="/assets/images/landing/sections/endereco.svg"
+                /><span
+                  >R. Percílio Neto, 407 | Sala B - Parque Taquaral - Campinas -
+                  SP</span
+                >
+              </li>
+            </ul>
+            <div class="footer-social">
+              <p>Nossas redes</p>
+              <div class="social-links">
+                <a
+                  href="https://www.facebook.com/vacinaone/"
+                  aria-label="Facebook"
+                  ><svg
+                    stroke="currentColor"
+                    fill="currentColor"
+                    stroke-width="0"
+                    viewBox="0 0 320 512"
+                    aria-hidden="true"
+                    height="1em"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"
+                    ></path></svg></a
+                ><a
+                  href="https://www.instagram.com/vacinaone/"
+                  aria-label="Instagram"
+                  ><svg
+                    stroke="currentColor"
+                    fill="currentColor"
+                    stroke-width="0"
+                    viewBox="0 0 448 512"
+                    aria-hidden="true"
+                    height="1em"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                    ></path></svg></a
+                ><a
+                  href="https://wa.me/5519971010707?text=Ol%C3%A1%21%20Quero%20informa%C3%A7%C3%B5es%20sobre%20a%20campanha%20de%20vacina%C3%A7%C3%A3o%20contra%20a%20gripe%20de%202027%20para%20minha%20fam%C3%ADlia."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp"
+                  ><img
+                    alt=""
+                    aria-hidden="true"
+                    loading="lazy"
+                    width="22"
+                    height="22"
+                    decoding="async"
+                    src="/assets/images/social/whatsapp.svg"
+                /></a>
+              </div>
+            </div>
+          </div>
+          <div class="reveal footer-right" style="--reveal-delay: 0.1s">
+            <h2>Ficou com alguma dúvida? Fale com a gente.</h2>
+            <p>
+              Fale com a equipe sobre a Campanha de Gripe 2027 para sua família
+              ou empresa.
+            </p>
+            <a
+              href="https://wa.me/5519971010707?text=Ol%C3%A1%21%20Quero%20informa%C3%A7%C3%B5es%20sobre%20a%20campanha%20de%20vacina%C3%A7%C3%A3o%20contra%20a%20gripe%20de%202027%20para%20minha%20fam%C3%ADlia."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa="wa_rodape"
+              class="footer-cta interactive-btn"
+              ><img
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                width="18"
+                height="18"
+                decoding="async"
+                src="/assets/images/social/whatsapp.svg"
+              />FALAR NO WHATSAPP</a
+            >
+          </div>
+        </div>
+      </footer>
+      <div class="copyright-bar">
+        <div class="container copyright-inner">
+          <p>© 2026 - VacinaOne | Todos os direitos reservados.</p>
+          <div class="copyright-links">
+            <a href="/politica-de-privacidade">Política de Privacidade</a
+            ><span>|</span><a href="/uso-de-cookies">Uso de Cookies</a>
+          </div>
+          <a
+            href="https://memedigital.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="MEME Digital - abre em nova guia"
+            class="meme-link"
+            ><span>Dev. &amp; Design By</span
+            ><img
+              alt="MEME Digital"
+              loading="lazy"
+              width="53"
+              height="17"
+              decoding="async"
+              src="/assets/images/landing/hero/logo-direitos-autorais-meme-digital.png"
+          /></a>
+        </div>
+      </div>
+    </main>
+
+    <div class="fixed">
+      <a class="btn" href="#cadastro">Cadastre-se</a
+      ><a href="#empresas">Empresas</a>
+    </div>
+  </body>
+</html>

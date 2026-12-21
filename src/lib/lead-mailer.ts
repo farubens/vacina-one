@@ -225,7 +225,7 @@ function createAutoReplyText(lead: LeadPayload) {
   ].join("\n");
 }
 
-export async function sendLeadEmails(lead: LeadPayload) {
+export async function sendLeadEmails(lead: LeadPayload, fluCampaign = false) {
   const transporter = await getTransporter();
   const from = getRequiredEnv("MAIL_FROM");
   const replyTo = getReplyAddress();
@@ -246,9 +246,11 @@ export async function sendLeadEmails(lead: LeadPayload) {
     from,
     to: lead.email,
     replyTo,
-    subject: "Recebemos seu cadastro | VacinaOne",
-    text: createAutoReplyText(lead),
-    html: createAutoReplyHtml(lead),
+    subject: fluCampaign ? "Cadastro de interesse | Gripe 2027 – VacinaOne" : "Recebemos seu cadastro | VacinaOne",
+    text: fluCampaign
+      ? "Recebemos seu cadastro de interesse na campanha de vacinação contra a gripe de 2027. Vamos avisar você sobre as novidades. O cadastro não reserva doses nem confirma um agendamento.\n\nVacinaOne · Taquaral, Campinas"
+      : createAutoReplyText(lead),
+    html: fluCampaign ? undefined : createAutoReplyHtml(lead),
     attachments: brandAttachments,
   });
 }

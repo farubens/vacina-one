@@ -80,28 +80,50 @@ function redirectTo(path: string, request: Request) {
 export async function POST(request: Request) {
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
 
+  const fluCampaign = new URL(request.url).searchParams.get("campaign") === "gripe-2027";
+  function result(status: string) {
+    if (!fluCampaign) return redirectTo(`/obrigado?status=${status}`, request);
+    const code = { ok: 200, invalid: 400, "rate-limited": 429, error: 503 }[status];
+    return NextResponse.json({ status }, { status: code });
+  }
+
   if (isRateLimited(ip)) {
-    return redirectTo("/obrigado?status=rate-limited", request);
+    return result("rate-limited");
   }
 
   const formData = await request.formData();
 
   if (clean(formData.get("website"))) {
-    return redirectTo("/obrigado?status=ok", request);
+    return result("ok");
   }
 
   const lead = buildLead(formData);
 
+  if (fluCampaign) {
+    const digits = lead.phone.replace(/\D/g, "");
+    if (formData.get("consent") !== "yes" || !/^(55)?[1-9]\d{9,10}$/.test(digits)) {
+      return result("invalid");
+    }
+    lead.phone = digits;
+    lead.vaccine = "Gripe 2027 - Interesse familiar";
+    lead.coupon = "";
+  }
+
   if (!isValidLead(lead)) {
-    return redirectTo("/obrigado?status=invalid", request);
+    return result("invalid");
   }
 
   try {
     await appendLeadToSheet(lead);
-    await sendLeadEmails(lead);
-    return redirectTo("/obrigado?status=ok", request);
+    if (fluCampaign) {
+      // A saved registration must not be submitted twice if SMTP fails.
+      await sendLeadEmails(lead, true).catch(() => console.error("Flu campaign email failed"));
+    } else {
+      await sendLeadEmails(lead);
+    }
+    return result("ok");
   } catch (error) {
     console.error("Lead submission failed", error);
-    return redirectTo("/obrigado?status=error", request);
+    return result("error");
   }
 }
