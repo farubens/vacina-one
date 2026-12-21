@@ -2,6 +2,16 @@ const form = document.querySelector(".lead-form");
 const submit = form.querySelector("button");
 const feedback = form.querySelector("[role=status]");
 const phone = form.elements.phone;
+const submitLabel = submit.textContent;
+const whatsapp = document.querySelector('[data-wa="wa_rodape"]');
+
+function showWhatsApp(message) {
+  const link = document.createElement("a");
+  link.href = whatsapp.href;
+  link.className = "btn";
+  link.textContent = "Abrir o WhatsApp";
+  feedback.replaceChildren(message, document.createElement("br"), link);
+}
 
 phone.addEventListener("input", () => phone.setCustomValidity(""));
 
@@ -25,10 +35,10 @@ form.addEventListener("submit", async (event) => {
     if (response.ok && result.status === "ok") {
       form.reset();
       form.replaceChildren(feedback);
-      feedback.textContent =
-        "Cadastro realizado! Você receberá as novidades da Campanha de Gripe 2027 da VacinaOne.";
+      showWhatsApp("Cadastro realizado! Continue a conversa pelo WhatsApp.");
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: "generate_lead" });
+      window.location.assign(whatsapp.href);
     } else if (response.status === 429) {
       feedback.textContent = "Aguarde um minuto e tente novamente.";
     } else if (response.status === 400) {
@@ -38,11 +48,10 @@ form.addEventListener("submit", async (event) => {
       throw new Error("Cadastro indisponível");
     }
   } catch {
-    feedback.textContent =
-      "Não conseguimos confirmar o cadastro. Tente novamente ou fale com a equipe pelo WhatsApp no rodapé.";
+    showWhatsApp("Não conseguimos confirmar o cadastro. Tente novamente ou fale com a equipe.");
   } finally {
     submit.disabled = false;
-    submit.textContent = "Cadastrar meu interesse";
+    submit.textContent = submitLabel;
     feedback.hidden = false;
     feedback.focus();
   }
